@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الجداول الدراسية - مدرسة الإيمان</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .main-container {
+            background: white;
+            width: 90%;
+            max-width: 800px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .school-logo { width: 120px; margin-bottom: 20px; }
+        
+        h1 { color: #333; margin-bottom: 10px; font-size: 24px; }
+        .subtitle { color: #666; margin-bottom: 30px; font-size: 1.1em; }
+
+        /* شبكة الأزرار */
+        .classes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .class-link {
+            background-color: #333;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+            font-size: 1.1em;
+        }
+
+        .class-link:hover {
+            background-color: #555;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .footer-text {
+            margin-top: 40px;
+            color: #aaa;
+            font-size: 0.9em;
+        }
+
+        .credit {
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            font-size: 11px;
+            color: #b0b0b0;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<div class="credit">by Eng Ahmad Hussein</div>
+
+<div class="main-container">
+     <img src="logo school.png" alt="مدرسة الإيمان الثانوية" class="school-logo">
+    <h1>بوابة الجداول الدراسية الافتراضية</h1>
+    <p class="subtitle">مدرسة الإيمان الثانوية - فرع الشيخ علي قدورة الطزيز</p>
+    
+    <div class="classes-grid">
+        <a href="https://ahmadicloudox-web.github.io/class1-table/" class="class-link">الصف الأول</a>
+        <a href="https://ahmadicloudox-web.github.io/class2-table/" class="class-link">الصف الثاني</a>
+        <a href="https://ahmadicloudox-web.github.io/class3-table/" class="class-link">الصف الثالث</a>
+        <a href="https://ahmadicloudox-web.github.io/class4-table/" class="class-link">الصف الرابع</a>
+        <a href="https://ahmadicloudox-web.github.io/class5-table/" class="class-link">الصف الخامس</a>
+        <a href="https://ahmadicloudox-web.github.io/class6-table/" class="class-link">الصف السادس</a>
+        <a href="https://ahmadicloudox-web.github.io/class7-table/" class="class-link">الصف السابع</a>
+        <a href="https://ahmadicloudox-web.github.io/class8-table/" class="class-link">الصف الثامن</a>
+        <a href="https://ahmadicloudox-web.github.io/class9-table/" class="class-link">الصف التاسع</a>
+        <a href="https://ahmadicloudox-web.github.io/class10-table/" class="class-link">الصف العاشر</a>
+        <a href="https://ahmadicloudox-web.github.io/class11S-table/" class="class-link">11 علمي</a>
+        <a href="https://ahmadicloudox-web.github.io/class11A-table/" class="class-link">11 أدبي</a>
+    </div>
+
+    <p class="footer-text">الرجاء اختيار الصف لعرض الجدول</p>
+</div>
+
+</body>
+</html>
